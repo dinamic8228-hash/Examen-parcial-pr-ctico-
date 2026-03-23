@@ -1,63 +1,10 @@
-# Examen-parcial-practico-
+**Sistema de gestión de calificaciones – C++**
 
-# Sistema de Gestión de Calificaciones de Estudiantes
+Este es un programa en C++ que hice para administrar las calificaciones de un grupo de estudiantes(20). La idea era trabajar con arreglos y funciones, así que opté por algo práctico: un menú donde se pueden registrar nombres y notas, calcular el promedio, ver la nota más alta y más baja, y mostrar quiénes aprobaron (nota mayor o igual a 70). El límite de estudiantes es 20, para mantenerlo sencillo.
 
-## 📌 Descripción
+Organicé el código en funciones separadas para que no quedara todo en el main. Así, cada tarea tiene su propia función: `registrar()`, `calcularPromedio()`, `notaAlta()`, `notaBaja()` y `mostrarAprobados()`. Esto ayudó a que el programa sea más legible y a que, si algo fallaba, fuera más fácil depurar.
 
-Este proyecto consiste en el desarrollo de un programa en C++ que permite gestionar las calificaciones de un grupo de estudiantes utilizando arreglos y funciones.
-
-El sistema permite registrar estudiantes, calcular estadísticas y mostrar resultados mediante un menú interactivo.
-
----
-
-## ⚙️ Funcionalidades
-
-* Registro de estudiantes (máximo 20)
-* Almacenamiento de nombres y calificaciones
-* Cálculo del promedio general
-* Identificación de la nota más alta
-* Identificación de la nota más baja
-* Visualización de estudiantes aprobados (nota >= 70)
-* Menú interactivo
-
----
-
-## 🧠 Estructura del programa
-
-Se utilizaron las siguientes funciones:
-
-* `registrar()` → Guarda nombres y calificaciones
-* `calcularPromedio()` → Calcula el promedio
-* `notaAlta()` → Obtiene la nota mayor
-* `notaBaja()` → Obtiene la nota menor
-* `mostrarAprobados()` → Lista estudiantes aprobados
-
-
-## 📸 Capturas
-
-### Registro de estudiantes
-
-(Insertar imagen aquí)
-
-### Cálculo de promedio
-
-(Insertar imagen aquí)
-
-### Nota más alta y baja
-
-(Insertar imagen aquí)
-
-### Estudiantes aprobados
-
-(Insertar imagen aquí)
-
----
-
-## 📚 Conclusión
-
-Este proyecto permitió aplicar el uso de arreglos, funciones y estructuras de control en C++, logrando un código organizado, modular y funcional.
-
----
+Aunque al principio me costó coordinar los arreglos con las funciones al final quedó un programa estable. Fue una buena práctica para reforzar el paso de parámetros, ademas cumple con lo que pedían y me dejó más claro cómo se organiza un proyecto en C++ sin hacer un desorden.
 
 ## 👤 Autor
 
